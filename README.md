@@ -180,8 +180,7 @@ Skills:
 - RViz2
 - Robot Localization
 
-LinkedIn:
-(Add your LinkedIn profile)
+LinkedIn: https://linkedin.com/in/nikhilbhorkade
 
 ---
 
