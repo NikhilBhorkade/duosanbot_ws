@@ -1,0 +1,82 @@
+[0.008s] Invoking command in '/home/nik/duosanbot_ws/build/duosanbot_core': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nik/bot_ws/install/parul:/home/nik/bot_ws/install/nikhil:/home/nik/turtlebot3_ws/install/turtlebot3_teleop:/home/nik/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake /home/nik/duosanbot_ws/src/duosanbot_core -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/nik/duosanbot_ws/install/duosanbot_core
+[0.124s] -- The C compiler identification is GNU 11.4.0
+[0.207s] -- The CXX compiler identification is GNU 11.4.0
+[0.213s] -- Detecting C compiler ABI info
+[0.294s] -- Detecting C compiler ABI info - done
+[0.302s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.302s] -- Detecting C compile features
+[0.303s] -- Detecting C compile features - done
+[0.306s] -- Detecting CXX compiler ABI info
+[0.385s] -- Detecting CXX compiler ABI info - done
+[0.390s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.390s] -- Detecting CXX compile features
+[0.391s] -- Detecting CXX compile features - done
+[0.398s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.516s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.568s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.604s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.664s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.665s] -- Added test 'lint_cmake' to check CMake code style
+[0.666s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.667s] -- Added test 'xmllint' to check XML markup files
+[0.668s] -- Configuring done
+[0.669s] -- Generating done
+[0.670s] -- Build files have been written to: /home/nik/duosanbot_ws/build/duosanbot_core
+[0.673s] Invoked command in '/home/nik/duosanbot_ws/build/duosanbot_core' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nik/bot_ws/install/parul:/home/nik/bot_ws/install/nikhil:/home/nik/turtlebot3_ws/install/turtlebot3_teleop:/home/nik/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake /home/nik/duosanbot_ws/src/duosanbot_core -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/nik/duosanbot_ws/install/duosanbot_core
+[0.674s] Invoking command in '/home/nik/duosanbot_ws/build/duosanbot_core': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nik/bot_ws/install/parul:/home/nik/bot_ws/install/nikhil:/home/nik/turtlebot3_ws/install/turtlebot3_teleop:/home/nik/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake --build /home/nik/duosanbot_ws/build/duosanbot_core -- -j12 -l12
+[0.717s] Invoked command in '/home/nik/duosanbot_ws/build/duosanbot_core' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nik/bot_ws/install/parul:/home/nik/bot_ws/install/nikhil:/home/nik/turtlebot3_ws/install/turtlebot3_teleop:/home/nik/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake --build /home/nik/duosanbot_ws/build/duosanbot_core -- -j12 -l12
+[0.729s] Invoking command in '/home/nik/duosanbot_ws/build/duosanbot_core': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nik/bot_ws/install/parul:/home/nik/bot_ws/install/nikhil:/home/nik/turtlebot3_ws/install/turtlebot3_teleop:/home/nik/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake --install /home/nik/duosanbot_ws/build/duosanbot_core
+[0.739s] -- Install configuration: ""
+[0.739s] -- Execute custom install script
+[0.740s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/launch/display.launch.py
+[0.752s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/launch/hardware.launch.py
+[0.763s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/launch/localization.launch.py
+[0.773s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/launch/mapping.launch.py
+[0.785s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/launch/master_bringup.launch.py
+[0.794s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/launch/nav.launch.py
+[0.805s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/launch/navigation.launch.py
+[0.816s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/urdf/robot.urdf.xacro
+[0.827s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/params/ekf.yaml
+[0.839s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/params/mapper_params_online_async.yaml
+[0.849s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/params/nav2_params.yaml
+[0.860s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/meshes/base_link.part
+[0.869s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/meshes/base_link.stl
+[0.875s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/meshes/caster_link_front.part
+[0.883s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/meshes/caster_link_front.stl
+[0.889s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/meshes/caster_link_rear.part
+[0.896s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/meshes/caster_link_rear.stl
+[0.906s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/meshes/caster_w_f.part
+[0.917s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/meshes/caster_w_f.stl
+[0.923s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/meshes/caster_w_r.part
+[0.930s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/meshes/caster_w_r.stl
+[0.937s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/meshes/left_wheel.part
+[0.947s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/meshes/left_wheel.stl
+[0.956s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/meshes/lidar_link.part
+[0.966s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/meshes/lidar_link.stl
+[0.976s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/meshes/right_wheel.part
+[0.987s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/meshes/right_wheel.stl
+[0.998s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/model/base_plate.stl
+[1.009s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/model/left_wheel_2.stl
+[1.020s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/model/lidar.stl
+[1.032s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/model/loda.stl
+[1.043s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/model/right_wheel_1.stl
+[1.054s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/maps/my_room_map.pgm
+[1.067s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/maps/my_room_map.yaml
+[1.077s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/lib/duosanbot_core/motor_debug_node.py
+[1.087s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/lib/duosanbot_core/laser_filter_node.py
+[1.097s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/ament_index/resource_index/package_run_dependencies/duosanbot_core
+[1.105s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/ament_index/resource_index/parent_prefix_path/duosanbot_core
+[1.114s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/environment/ament_prefix_path.sh
+[1.124s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/environment/ament_prefix_path.dsv
+[1.135s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/environment/path.sh
+[1.147s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/environment/path.dsv
+[1.159s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/local_setup.bash
+[1.170s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/local_setup.sh
+[1.180s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/local_setup.zsh
+[1.192s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/local_setup.dsv
+[1.200s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/package.dsv
+[1.211s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/ament_index/resource_index/packages/duosanbot_core
+[1.222s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/cmake/duosanbot_coreConfig.cmake
+[1.235s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/cmake/duosanbot_coreConfig-version.cmake
+[1.248s] -- Symlinking: /home/nik/duosanbot_ws/install/duosanbot_core/share/duosanbot_core/package.xml
+[1.262s] Invoked command in '/home/nik/duosanbot_ws/build/duosanbot_core' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nik/bot_ws/install/parul:/home/nik/bot_ws/install/nikhil:/home/nik/turtlebot3_ws/install/turtlebot3_teleop:/home/nik/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake --install /home/nik/duosanbot_ws/build/duosanbot_core

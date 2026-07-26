@@ -1,0 +1,4 @@
+source;share/duosanbot_core/local_setup.bash
+source;share/duosanbot_core/local_setup.dsv
+source;share/duosanbot_core/local_setup.sh
+source;share/duosanbot_core/local_setup.zsh

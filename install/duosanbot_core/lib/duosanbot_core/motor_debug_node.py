@@ -1,0 +1,1 @@
+/home/nik/duosanbot_ws/src/duosanbot_core/scripts/motor_debug_node.py

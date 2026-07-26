@@ -1,0 +1,301 @@
+<?xml version="1.0" ?>
+<!-- Generated using onshape-to-robot -->
+<robot name="my_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <link name="base_footprint"/>
+  <joint name="base_footprint_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 0.039" rpy="0 0 0"/> 
+  </joint>
+
+  <!-- Link base_link -->
+  <link name="base_link">
+    <inertial>
+      <origin xyz="-0.0444386 -0.0134369 0.0889141" rpy="0 0 0"/>
+      <mass value="1.85939"/>
+      <inertia ixx="0.0203517" ixy="1.75483e-06" ixz="7.8121e-07" iyy="0.0195818" iyz="7.55241e-05" izz="0.0139604"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.0444236 -0.0111873 -0.0135806" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://duosanbot_core/meshes/base_link.stl"/>
+      </geometry>
+      <material name="base_link_material">
+        <color rgba="0.615686 0.811765 0.929412 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0444236 -0.0111873 -0.0135806" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://duosanbot_core/meshes/base_link.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link lidar_link -->
+  <link name="laser_frame">
+    <inertial>
+      <origin xyz="-0 0 -0.0055" rpy="0 0 0"/>
+      <mass value="0.0229073"/>
+      <inertia ixx="3.83951e-06" ixy="0" ixz="0" iyy="3.83951e-06" iyz="0" izz="7.21707e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0.0979594 -0.1062" rpy="0 -0 0"/>
+      <geometry>
+       	<mesh filename="package://duosanbot_core/meshes/lidar_link.stl"/>
+      </geometry>
+      <material name="lidar_link_material">
+        <color rgba="0.768627 0.886275 0.952941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0.0979594 -0.1062" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://duosanbot_core/meshes/lidar_link.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from base_link to lidar_link -->
+  <joint name="lidar_joint" type="revolute">
+    <origin xyz="-0.0444236 -0.109147 0.0926194" rpy="0 -0 0"/>
+    <parent link="base_link"/>
+    <child link="laser_frame"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
+  </joint>
+  <!-- Link caster_link_rear -->
+  <link name="caster_link_rear">
+    <inertial>
+      <origin xyz="-3.97114e-05 0.00182401 -0.0102117" rpy="0 0 0"/>
+      <mass value="0.0157127"/>
+      <inertia ixx="2.08551e-06" ixy="5.81e-10" ixz="-3.254e-09" iyy="2.05978e-06" iyz="2.26392e-07" izz="1.5893e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 -0.104482 0.00376319" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://duosanbot_core/meshes/caster_link_rear.stl"/>
+      </geometry>
+      <material name="caster_link_rear_material">
+        <color rgba="0.231373 0.380392 0.705882 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 -0.104482 0.00376319" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://duosanbot_core/meshes/caster_link_rear.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link caster_w_r -->
+  <link name="caster_w_r">
+    <inertial>
+      <origin xyz="0 0 -0.0054" rpy="0 0 0"/>
+      <mass value="0.0121328"/>
+      <inertia ixx="8.04966e-07" ixy="0" ixz="0" iyy="8.04966e-07" iyz="0" izz="1.37407e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.0686856 0.035 -0.0054" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://duosanbot_core/meshes/caster_w_r.stl"/>
+      </geometry>
+      <material name="caster_w_r_material">
+        <color rgba="0.917647 0.917647 0.917647 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0686856 0.035 -0.0054" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://duosanbot_core/meshes/caster_w_r.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from caster_link_rear to caster_w_r -->
+  <joint name="caster_r_joint" type="revolute">
+    <origin xyz="0.00532197 0.00560402 -0.0312368" rpy="1.5708 -0 1.5708"/>
+    <parent link="caster_link_rear"/>
+    <child link="caster_w_r"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
+  </joint>
+  <!-- Joint from base_link to caster_link_rear -->
+  <joint name="rear_caster_joint" type="revolute">
+    <origin xyz="-0.0444236 0.0932942 -0.0173438" rpy="-0 -0 0"/>
+    <parent link="base_link"/>
+    <child link="caster_link_rear"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
+  </joint>
+  <!-- Link caster_link_front -->
+  <link name="caster_link_front">
+    <inertial>
+      <origin xyz="-3.97114e-05 -0.00182401 -0.0102117" rpy="0 0 0"/>
+      <mass value="0.0157127"/>
+      <inertia ixx="2.08551e-06" ixy="-5.81e-10" ixz="-3.254e-09" iyy="2.05978e-06" iyz="-2.26392e-07" izz="1.5893e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0.104482 0.00376319" rpy="-0 -0 0"/>
+      <geometry>
+        <mesh filename="package://duosanbot_core/meshes/caster_link_front.stl"/>
+      </geometry>
+      <material name="caster_link_front_material">
+        <color rgba="0.231373 0.380392 0.705882 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0.104482 0.00376319" rpy="-0 -0 0"/>
+      <geometry>
+        <mesh filename="package://duosanbot_core/meshes/caster_link_front.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link caster_w_f -->
+  <link name="caster_w_f">
+    <inertial>
+      <origin xyz="0 0 -0.0054" rpy="0 0 0"/>
+      <mass value="0.0121328"/>
+      <inertia ixx="8.04966e-07" ixy="0" ixz="0" iyy="8.04966e-07" iyz="0" izz="1.37407e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.110086 -0.035 -0.0054" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://duosanbot_core/meshes/caster_w_f.stl"/>
+      </geometry>
+      <material name="caster_w_f_material">
+        <color rgba="0.917647 0.917647 0.917647 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.110086 -0.035 -0.0054" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://duosanbot_core/meshes/caster_w_f.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from caster_link_front to caster_w_f -->
+  <joint name="caster_f_joint" type="revolute">
+    <origin xyz="-0.00524359 -0.00560402 -0.0312368" rpy="-1.5708 0 1.5708"/>
+    <parent link="caster_link_front"/>
+    <child link="caster_w_f"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
+  </joint>
+  <!-- Joint from base_link to caster_link_front -->
+  <joint name="front_caster_joint" type="revolute">
+    <origin xyz="-0.0444236 -0.115669 -0.0173438" rpy="0 -0 0"/>
+    <parent link="base_link"/>
+    <child link="caster_link_front"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
+  </joint>
+  <!-- Link left_wheel -->
+  <link name="left_wheel">
+    <inertial>
+      <origin xyz="0 0 -0.0172227" rpy="0 0 0"/>
+      <mass value="0.143022"/>
+      <inertia ixx="5.91137e-05" ixy="0" ixz="0" iyy="5.91137e-05" iyz="0" izz="8.68018e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.192515 -0.0585796 -0.039" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://duosanbot_core/meshes/left_wheel.stl"/>
+      </geometry>
+      <material name="left_wheel_material">
+        <color rgba="0.647059 0.647059 0.647059 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.192515 -0.0585796 -0.039" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://duosanbot_core/meshes/left_wheel.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from base_link to left_wheel -->
+  <joint name="left_wheel_joint" type="continuous">
+    <origin xyz="0.0360764 -0.0111873 -0.0282865" rpy="-3.14159 1.5708 0"/>
+    <parent link="base_link"/>
+    <child link="left_wheel"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10"/>
+  </joint>
+  <!-- Link right_wheel -->
+  <link name="right_wheel">
+    <inertial>
+      <origin xyz="0 0 -0.0172227" rpy="0 0 0"/>
+      <mass value="0.143022"/>
+      <inertia ixx="5.91137e-05" ixy="0" ixz="0" iyy="5.91137e-05" iyz="0" izz="8.68018e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.287515 -0.0585796 -0.039" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://duosanbot_core/meshes/right_wheel.stl"/>
+      </geometry>
+      <material name="right_wheel_material">
+        <color rgba="0.647059 0.647059 0.647059 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.287515 -0.0585796 -0.039" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://duosanbot_core/meshes/right_wheel.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from base_link to right_wheel -->
+  <joint name="right_wheel_joint" type="continuous">
+    <origin xyz="-0.124924 -0.0111873 -0.0282865" rpy="-3.14159 -1.5708 0"/>
+    <parent link="base_link"/>
+    <child link="right_wheel"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10"/>
+  </joint>
+
+  <gazebo>
+    <plugin
+      filename="ignition-gazebo-diff-drive-system.so"
+      name="ignition::gazebo::systems::DiffDrive">
+      <left_joint>left_wheel_joint</left_joint>
+      <right_joint>right_wheel_joint</right_joint>
+      <wheel_separation>0.161</wheel_separation> 
+      <wheel_radius>0.035</wheel_radius>
+      <topic>cmd_vel</topic>
+      <odom_topic>odom</odom_topic>
+      <tf_topic>tf</tf_topic>
+      <frame_id>odom</frame_id>
+      <child_frame_id>base_link</child_frame_id>
+      <publish_odom>true</publish_odom>
+      <publish_odom_tf>true</publish_odom_tf>
+      <publish_wheel_tf>true</publish_wheel_tf>
+    </plugin>
+    <plugin 
+  filename="ignition-gazebo-joint-state-publisher-system.so" 
+  name="ignition::gazebo::systems::JointStatePublisher"/>
+  </gazebo>
+
+  <gazebo reference="laser_frame">
+    <sensor name="gpu_lidar" type="gpu_lidar">
+      <pose>0 0 0 0 0 0</pose>
+      <topic>scan</topic>
+      <ignition_frame_id>laser_frame</ignition_frame_id>
+      <update_rate>10</update_rate>
+      <ray>
+        <scan>
+          <horizontal>
+            <samples>720</samples>
+            <resolution>1</resolution>
+            <min_angle>-3.14159</min_angle>
+            <max_angle>3.14159</max_angle>
+          </horizontal>
+        </scan>
+        <range>
+          <min>0.15</min>
+          <max>12.0</max>
+          <resolution>0.01</resolution>
+        </range>
+      </ray>
+      <always_on>1</always_on>
+      <visualize>true</visualize>
+    </sensor>
+  </gazebo>
+
+</robot>

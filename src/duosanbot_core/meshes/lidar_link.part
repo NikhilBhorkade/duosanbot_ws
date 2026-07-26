@@ -1,0 +1,13 @@
+{
+    "configuration": "default",
+    "documentId": "fb16798c3987375407148413",
+    "documentMicroversion": "0b4e41cd82fc6bc0343d07ff",
+    "elementId": "19e115fb4c44279e600d4392",
+    "fullConfiguration": "default",
+    "id": "MEP0VkfpmcPj5NVGP",
+    "isStandardContent": false,
+    "name": "lidar_link <1>",
+    "partId": "RRBD",
+    "suppressed": false,
+    "type": "Part"
+}

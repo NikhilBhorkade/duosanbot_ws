@@ -1,0 +1,1 @@
+/home/nik/duosanbot_ws/build/duosanbot_core/ament_cmake_core/duosanbot_coreConfig.cmake
