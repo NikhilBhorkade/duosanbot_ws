@@ -1,6 +1,24 @@
-# DuoSanBot - ROS 2 Autonomous Mobile Robot
+# DuoSanBot — ROS 2 Autonomous Mobile Robot 🤖
 
-DuoSanBot is a ROS 2-based Autonomous Mobile Robot (AMR) developed for autonomous navigation, mapping, localization, and hardware integration. The project is built using ROS 2 Humble and demonstrates a complete mobile robot software stack, including SLAM, Navigation2, robot modeling, and sensor integration.
+![ROS2](https://img.shields.io/badge/ROS2-Humble-blue)
+![Platform](https://img.shields.io/badge/Platform-Ubuntu%2022.04-orange)
+![Nav2](https://img.shields.io/badge/Navigation-Nav2-green)
+![License](https://img.shields.io/badge/License-Educational-lightgrey)
+
+DuoSanBot is a ROS 2-based Autonomous Mobile Robot (AMR) developed for autonomous navigation, mapping, localization, and hardware integration. Built on ROS 2 Humble, it demonstrates a complete mobile robot software stack — SLAM, Navigation2, robot modeling, and sensor integration — with an added dual-mode sanitization payload (disinfectant pump + UV-C module) for indoor sanitization applications.
+
+DuoSanBot qualified for the **Aavishkar Zonal Level Project Competition (2025)**.
+
+---
+
+## Demo
+
+<!-- Replace these paths with your actual filenames from the Photos/ and videos/ folders -->
+| Robot Model (URDF) | Navigation in RViz2 | Gazebo Simulation |
+|---|---|---|
+| ![Robot Model](Photos/robot_model.jpg) | ![RViz Navigation](Photos/rviz_navigation.jpg) | ![Gazebo Sim](Photos/gazebo_sim.jpg) |
+
+🎥 **Full demo video:** [Watch here](videos/demo.mp4)
 
 ---
 
@@ -17,6 +35,7 @@ DuoSanBot is a ROS 2-based Autonomous Mobile Robot (AMR) developed for autonomou
 - Custom Python nodes
 - Robot meshes and CAD models
 - Occupancy Grid Mapping
+- Dual-mode sanitization payload (disinfectant pump + UV-C module)
 
 ---
 
@@ -39,12 +58,12 @@ duosanbot_ws/
 │       ├── package.xml
 │       └── CMakeLists.txt
 │
-├── build/
-├── install/
-└── log/
+├── Photos/
+├── videos/
+├── build/      # generated, gitignored
+├── install/    # generated, gitignored
+└── log/        # generated, gitignored
 ```
-
-> **Note:** `build`, `install`, and `log` are generated automatically and should not be committed to Git.
 
 ---
 
@@ -67,11 +86,8 @@ duosanbot_ws/
 
 ```bash
 cd ~/duosanbot_ws
-
 source /opt/ros/humble/setup.bash
-
 colcon build
-
 source install/setup.bash
 ```
 
@@ -80,31 +96,26 @@ source install/setup.bash
 ## Launch Files
 
 ### Hardware Bringup
-
 ```bash
 ros2 launch duosanbot_core hardware.launch.py
 ```
 
 ### Mapping
-
 ```bash
 ros2 launch duosanbot_core mapping.launch.py
 ```
 
 ### Localization
-
 ```bash
 ros2 launch duosanbot_core localization.launch.py
 ```
 
 ### Navigation
-
 ```bash
 ros2 launch duosanbot_core navigation.launch.py
 ```
 
 ### Complete Robot Bringup
-
 ```bash
 ros2 launch duosanbot_core master_bringup.launch.py
 ```
@@ -113,8 +124,7 @@ ros2 launch duosanbot_core master_bringup.launch.py
 
 ## Robot Description
 
-The robot model includes
-
+The robot model includes:
 - Differential Drive Base
 - LiDAR
 - Two Drive Wheels
@@ -126,15 +136,7 @@ The robot model includes
 
 ## Configuration Files
 
-The project contains configuration files for
-
-- Navigation2
-- EKF
-- SLAM Toolbox
-- Robot Parameters
-
-located in
-
+Configuration files for Navigation2, EKF, SLAM Toolbox, and Robot Parameters are located in:
 ```
 src/duosanbot_core/params/
 ```
@@ -143,8 +145,7 @@ src/duosanbot_core/params/
 
 ## Maps
 
-Saved maps are available inside
-
+Saved maps are available inside:
 ```
 src/duosanbot_core/maps/
 ```
@@ -166,19 +167,9 @@ src/duosanbot_core/maps/
 ## Author
 
 **Nikhil Bhorkade**
-
 Robotics & Automation Engineer
 
-Skills:
-- ROS 2
-- Navigation2
-- SLAM
-- Autonomous Mobile Robots
-- Python
-- C++
-- Gazebo
-- RViz2
-- Robot Localization
+Skills: ROS 2 · Navigation2 · SLAM · Autonomous Mobile Robots · Python · C++ · Gazebo · RViz2 · Robot Localization
 
 LinkedIn: https://linkedin.com/in/nikhilbhorkade
 
