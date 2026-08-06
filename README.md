@@ -49,9 +49,9 @@ duosanbot_ws/
 │
 ├── Photos/
 ├── videos/
-├── build/      # generated, gitignored
-├── install/    # generated, gitignored
-└── log/        # generated, gitignored
+├── build/      
+├── install/   
+└── log/        
 ```
 
 ---
