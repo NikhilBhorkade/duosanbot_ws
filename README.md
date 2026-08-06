@@ -11,17 +11,6 @@ DuoSanBot qualified for the **Aavishkar Zonal Level Project Competition (2025)**
 
 ---
 
-## Demo
-
-<!-- Replace these paths with your actual filenames from the Photos/ and videos/ folders -->
-| Robot Model (URDF) | Navigation in RViz2 | Gazebo Simulation |
-|---|---|---|
-| ![Robot Model](Photos/robot_model.jpg) | ![RViz Navigation](Photos/rviz_navigation.jpg) | ![Gazebo Sim](Photos/gazebo_sim.jpg) |
-
-🎥 **Full demo video:** [Watch here](videos/demo.mp4)
-
----
-
 ## Features
 
 - ROS 2 Humble
